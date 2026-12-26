@@ -4,10 +4,17 @@
     <title>B2B SaaS Founders &amp; Bootstrappers Hub</title>
     <link>https://b2b-saas-founders-circle-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:02:53 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:21:51 GMT</lastBuildDate>
     <atom:link href="https://b2b-saas-founders-circle-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: Go Language SaaS Microservices Discord (Discord)</title>
+      <link>https://discord.gg/golang</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/b2b-saas-founders-circle-hub/#b2b-saas-founders-bootstrappers-hub-discord-22-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:21:51 GMT</pubDate>
+      <description>Newly verified community added to B2B SaaS Founders &amp; Bootstrappers Hub: Go programmers building ultra-low-latency backend APIs, concurrency pipelines, and microservices.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Python Microservices Discord (Discord)</title>
       <link>https://discord.gg/python</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/b2b-saas-founders-circle-hub/#b2b-saas-founders-bootstrappers-hub-discord-21-2026-12-22</guid>
@@ -173,13 +180,6 @@
       <link>https://discord.gg/tech</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/b2b-saas-founders-circle-hub/#b2b-saas-founders-circle-hub-discord-20261002-1-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 07:20:14 GMT</pubDate>
-      <description>Newly verified community added to B2B SaaS Founders &amp; Bootstrappers Hub: Global discussion server for engineering disciplines, scientific methodology, and emerging tech.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Technology &amp; Science Discord (Discord)</title>
-      <link>https://discord.gg/tech</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/b2b-saas-founders-circle-hub/#b2b-saas-founders-circle-hub-discord-20261002-1-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 06:25:34 GMT</pubDate>
       <description>Newly verified community added to B2B SaaS Founders &amp; Bootstrappers Hub: Global discussion server for engineering disciplines, scientific methodology, and emerging tech.</description>
     </item>
   </channel>
